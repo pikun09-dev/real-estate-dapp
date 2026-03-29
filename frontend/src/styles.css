@@ -1,0 +1,14 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #1a1a1a;
+  background: #f6f7fb;
+}
+body { margin: 0; }
+.page { max-width: 1080px; margin: 0 auto; padding: 24px; }
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+.row, .grid { display: flex; gap: 8px; flex-wrap: wrap; }
+input { padding: 8px; min-width: 160px; }
+button { padding: 8px 12px; cursor: pointer; }
+.properties { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.property { border: 1px solid #ddd; border-radius: 8px; padding: 12px; background: #fff; }
+.property img { width: 100%; height: 140px; object-fit: cover; border-radius: 8px; }
